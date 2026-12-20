@@ -1,0 +1,73 @@
+/* Ajouts pour les fonctionnalites branchees sur le backend (le design d'origine est dans App.css) */
+
+.app-message.error { background: #fbeceb; border-color: #f0d0cd; color: #9a3d37; }
+.auth-message.info { color: #176344; }
+
+button:disabled { opacity: .55; cursor: not-allowed; transform: none !important; }
+
+.loading { color: #99a39c; font-size: 12px; padding: 25px 0; text-align: center; }
+.demo-hint { margin: 14px 0 0; padding: 10px 12px; border-radius: 10px; background: #eef5eb; color: #4f7561; font-size: 10px; line-height: 1.6; text-align: center; }
+.demo-hint strong { color: var(--green); }
+
+/* Notifications */
+.notif-wrap { position: relative; }
+.notification-button { position: relative; }
+.notif-badge { position: absolute; top: -5px; right: -7px; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 20px; background: #d2543c; color: #fff; font-size: 9px; font-weight: 800; display: grid; place-items: center; }
+.notif-dropdown { position: absolute; z-index: 20; top: 44px; right: -8px; width: 330px; max-width: 86vw; max-height: 420px; overflow: auto; padding: 8px; background: #fff; border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); }
+.notif-head { display: flex; align-items: center; justify-content: space-between; padding: 8px 10px; }
+.notif-head strong { font-size: 12px; }
+.notif-item { display: block; width: 100%; padding: 10px; border: 0; border-radius: 9px; background: transparent; color: var(--text); text-align: left; font-size: 11px; line-height: 1.5; }
+.notif-item:hover { background: #f4f8f3; }
+.notif-item.unread { background: #eef7f1; }
+.notif-item small { display: block; margin-top: 3px; color: var(--muted); font-size: 9px; }
+.notif-empty { padding: 18px 10px; color: #99a39c; font-size: 11px; text-align: center; }
+
+/* Boutons secondaires */
+.secondary-button { min-height: 42px; padding: 0 18px; border: 1px solid #cfe3d7; border-radius: 9px; background: #fff; color: var(--green); font-size: 11px; font-weight: 700; transition: .2s ease; }
+.secondary-button:hover { background: #f1f8f3; }
+.danger-link { border: 0; background: transparent; color: #a34d4d; font-size: 10px; font-weight: 700; }
+.action-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.wait-note { margin-top: 8px; padding: 12px; border-radius: 9px; background: #f4f6f1; color: #6d8075; font-size: 11px; line-height: 1.5; }
+
+/* Onglets */
+.tab-row { display: inline-flex; gap: 5px; padding: 4px; margin-bottom: 15px; border-radius: 30px; background: #f0f0e9; }
+.tab-row button { border: 0; border-radius: 30px; padding: 9px 16px; background: transparent; color: #64736a; font-size: 11px; font-weight: 700; }
+.tab-row button.active { background: var(--green); color: #fff; }
+
+/* Marketplace */
+.toolbar { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.toolbar .search-box { width: min(420px, 100%); background: #fff; border: 1px solid var(--border); }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 17px; }
+.product-card { display: flex; flex-direction: column; overflow: hidden; background: #fff; border: 1px solid var(--border); border-radius: 16px; box-shadow: 0 5px 18px rgba(34, 62, 44, .025); }
+.product-card img { width: 100%; height: 160px; object-fit: cover; background: #f1f2ed; }
+.product-body { display: flex; flex: 1; flex-direction: column; gap: 6px; padding: 16px; }
+.product-body h3 { margin: 0; font-size: 14px; color: #1a4434; }
+.product-body p { flex: 1; margin: 0; color: #8a978f; font-size: 11px; line-height: 1.6; }
+.product-meta { color: #98a29a; font-size: 10px; }
+.product-price { color: #0b6749; font-size: 17px; font-weight: 800; }
+.product-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; }
+.my-product-line { display: grid; grid-template-columns: 48px 1fr auto auto; gap: 13px; align-items: center; padding: 12px 0; border-top: 1px solid #f0f0eb; }
+.my-product-line img { width: 45px; height: 45px; object-fit: cover; border-radius: 9px; }
+.my-product-line strong, .my-product-line span { display: block; }
+.my-product-line div strong { font-size: 12px; }
+.my-product-line div span { margin-top: 4px; color: #98a29a; font-size: 10px; }
+
+/* Timeline : etape non demandee */
+.timeline-step.skipped > span { background: #f0f1ed; color: #b3bab4; }
+.timeline-step.current > span { box-shadow: 0 0 0 4px rgba(19, 131, 95, .15); }
+
+/* Transactions a inspecter */
+.inspect-line { display: grid; grid-template-columns: 48px 1fr auto auto; gap: 13px; align-items: center; padding: 12px 0; border-top: 1px solid #f0f0eb; }
+.inspect-line img { width: 45px; height: 45px; object-fit: cover; border-radius: 9px; }
+.inspect-line strong, .inspect-line span { display: block; }
+.inspect-line div strong { font-size: 12px; }
+.inspect-line div span { margin-top: 4px; color: #98a29a; font-size: 10px; }
+
+.standard-form select { border: 1px solid var(--border); border-radius: 9px; padding: 12px; background: #fffefa; font-size: 12px; color: var(--text); }
+.complaint-ref { display: inline-block; margin-top: 6px; color: #0c704f; font-size: 10px; font-weight: 700; }
+
+@media (max-width: 600px) {
+  .my-product-line, .inspect-line { grid-template-columns: 40px 1fr auto; }
+  .my-product-line > :nth-child(3), .inspect-line > :nth-child(3) { display: none; }
+  .notif-dropdown { position: fixed; top: 70px; right: 8px; left: 8px; width: auto; max-width: none; }
+}
